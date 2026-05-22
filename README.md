@@ -1,10 +1,10 @@
 # my-first-pr
 
-A sampl project to practice opening pull requests with Claude Code.
+A sample project to practice opening pull requests with Claude Code.
 
 ## Getting Started
 
-Clone this repository and explore the code. Contributions are welcom!
+Clone this repository and explore the code. Contributions are welcome!
 
 ## Contributing
 
